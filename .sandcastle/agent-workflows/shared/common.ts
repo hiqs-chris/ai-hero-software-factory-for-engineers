@@ -23,7 +23,7 @@ export const writeJson = (filename: string, value: unknown): void => {
 
 // The one agent every factory workflow runs. It authenticates with a Claude
 // subscription. To bill the API instead, pass ANTHROPIC_API_KEY here and in
-// the workflow's env in place of CLAUDE_CODE_OAUTH_TOKEN.
+// the workflow's env in place of OPENCODE_API_KEY.
 //
 // Sandcastle runs every agent with its permission checks skipped, so it can
 // use any tool. Claude Code also accepts `permissionMode: "auto"` here for
@@ -32,7 +32,7 @@ export const claudeAgent = () =>
   sandcastle.opencode("hiqs/code-model", {
     agent: "build",
     env: {
-      apiKey: required("OPENCODE_API_TOKEN"),
+      OPENCODE_API_KEY: required("OPENCODE_API_KEY"),
       baseUrl: "https://llm.hiqs.de/v1",
     },
   });

@@ -23,7 +23,7 @@
           }
         }
       }
-    },
-    "model": "hiqs/code-model"
-  }
+    }
+  },
+  "model": "hiqs/code-model"
 }

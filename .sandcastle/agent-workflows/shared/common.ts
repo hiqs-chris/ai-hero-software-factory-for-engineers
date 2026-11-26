@@ -33,6 +33,5 @@ export const claudeAgent = () =>
     agent: "build",
     env: {
       OPENCODE_API_KEY: required("OPENCODE_API_KEY"),
-      baseUrl: "https://llm.hiqs.de/v1",
     },
   });

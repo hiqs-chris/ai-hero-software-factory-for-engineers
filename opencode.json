@@ -11,7 +11,7 @@
       "models": {
         "code-model": {
           "name": "code-model",
-          "modelID": "code-model",
+          "modelID": "code-model-low-prio",
           "capabilities": {
             "tools": true,
             "input": ["text", "image"],

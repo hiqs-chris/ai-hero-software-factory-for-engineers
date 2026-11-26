@@ -9,8 +9,8 @@
         "apiKey": "{env:OPENCODE_API_KEY}"
       },
       "models": {
-        "code-model": {
-          "name": "code-model",
+        "code-model-low-prio": {
+          "name": "code-model-low-prio",
           "modelID": "code-model-low-prio",
           "capabilities": {
             "tools": true,
@@ -25,5 +25,5 @@
       }
     }
   },
-  "model": "hiqs/code-model"
+  "model": "hiqs/code-model-low-prio"
 }

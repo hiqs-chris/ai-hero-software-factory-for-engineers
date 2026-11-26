@@ -303,8 +303,8 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Install Claude Code
-        run: npm install -g @anthropic-ai/claude-code
+      - name: Install Opencode
+        run: npm install -g @ai-sdk/openai-compatible
 
       - name: Cache agent-browser's Chrome
         uses: actions/cache@v4
@@ -422,8 +422,8 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Install Claude Code
-        run: npm install -g @anthropic-ai/claude-code
+      - name: Install Opencode
+        run: npm install -g @ai-sdk/openai-compatible
 
       - name: Cache agent-browser's Chrome
         uses: actions/cache@v4

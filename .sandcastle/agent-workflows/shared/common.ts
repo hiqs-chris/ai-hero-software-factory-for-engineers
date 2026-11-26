@@ -29,8 +29,10 @@ export const writeJson = (filename: string, value: unknown): void => {
 // use any tool. Claude Code also accepts `permissionMode: "auto"` here for
 // AI-mediated approvals instead (Claude only; other agents don't offer it).
 export const claudeAgent = () =>
-  sandcastle.claudeCode("claude-opus-5-5", {
+  sandcastle.opencode("hiqs/code-model", {
+    agent: "build",
     env: {
-      CLAUDE_CODE_OAUTH_TOKEN: required("CLAUDE_CODE_OAUTH_TOKEN"),
+      apiKey: required("OPENCODE_API_TOKEN"),
+      baseUrl: "https://llm.hiqs.de/v1",
     },
   });

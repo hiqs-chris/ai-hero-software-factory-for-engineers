@@ -173,9 +173,9 @@ jobs:
         if: steps.batch.outputs.numbers != '[]'
         run: npm ci
 
-      - name: Install Claude Code
+      - name: Install Opencode
         if: steps.batch.outputs.numbers != '[]'
-        run: npm install -g @anthropic-ai/claude-code
+        run: npm install -g @ai-sdk/openai-compatible
 
       - name: Cache agent-browser's Chrome
         if: steps.batch.outputs.numbers != '[]'

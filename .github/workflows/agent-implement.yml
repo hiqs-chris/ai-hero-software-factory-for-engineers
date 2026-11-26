@@ -135,7 +135,7 @@ jobs:
         run: npm ci
 
       - name: Install Opencode
-        run: npm install -g @ai-sdk/openai-compatible
+        run: npm install -g opencode-ai
 
       - name: Cache agent-browser's Chrome
         uses: actions/cache@v4
